@@ -1,5 +1,5 @@
 <h1 align="center">Destroylist: Phishing &amp; Scam Domain Blacklist</h1>
-
+SZABADSÁG FÉNYE
 <p align="center">
   <img src="scripts/destroylist_image.png" alt="Destroylist" width="600"/>
 </p>
